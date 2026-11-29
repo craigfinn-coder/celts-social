@@ -1,9 +1,4 @@
 {
-  "celtic-january-targets": {
-    "at": "2026-11-06T12:12:12+00:00",
-    "link": "https://celtsarehere.com/celtic-january-targets/",
-    "buffer": "post 6aedc412e45c1855cb389c17 due 2026-11-06T12:12:02.752Z"
-  },
   "celtic-group-move-board-backs": {
     "at": "2026-11-06T12:44:17+00:00",
     "link": "https://celtsarehere.com/celtic-group-move-board-backs/",
@@ -1998,5 +1993,10 @@
     "at": "2026-11-29T12:45:53+00:00",
     "link": "https://celtsarehere.com/celtic-group-agm-warning/",
     "buffer": "post 6b0c1e77b0c89c1e602c4b66 due 2026-11-29T12:45:43.336Z"
+  },
+  "celtic-star-gesture-hearts": {
+    "at": "2026-11-29T13:23:59+00:00",
+    "link": "https://celtsarehere.com/celtic-star-gesture-hearts/",
+    "buffer": "post 6b0c27657409e3e8627c128b due 2026-11-29T13:23:49.298Z"
   }
 }
