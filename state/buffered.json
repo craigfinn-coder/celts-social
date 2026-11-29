@@ -1,9 +1,4 @@
 {
-  "oneill-celtic-europa-league-win": {
-    "at": "2026-11-06T12:05:58+00:00",
-    "link": "https://celtsarehere.com/oneill-celtic-europa-league-win/",
-    "buffer": "post 6aedc29c0b0f6e64a0b9503e due 2026-11-06T12:05:48.047Z"
-  },
   "celtic-january-targets": {
     "at": "2026-11-06T12:12:12+00:00",
     "link": "https://celtsarehere.com/celtic-january-targets/",
@@ -1998,5 +1993,10 @@
     "at": "2026-11-29T11:46:49+00:00",
     "link": "https://celtsarehere.com/camilo-duran-sends-kasper-hogh-message-before-hearts-trip/",
     "buffer": "post 6b0c109fddde5ee10f210c88 due 2026-11-29T11:46:39.702Z"
+  },
+  "celtic-group-agm-warning": {
+    "at": "2026-11-29T12:45:53+00:00",
+    "link": "https://celtsarehere.com/celtic-group-agm-warning/",
+    "buffer": "post 6b0c1e77b0c89c1e602c4b66 due 2026-11-29T12:45:43.336Z"
   }
 }
