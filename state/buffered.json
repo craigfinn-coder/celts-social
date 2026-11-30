@@ -1,9 +1,4 @@
 {
-  "celtic-europa-league-qualification-points": {
-    "at": "2026-11-07T22:00:31+00:00",
-    "link": "https://celtsarehere.com/celtic-europa-league-qualification-points/",
-    "buffer": "post 6aef9f74562f2e6de982322a due 2026-11-07T22:00:20.882Z"
-  },
   "james-penrice-penalty-st-mirren": {
     "at": "2026-11-07T23:51:28+00:00",
     "link": "https://celtsarehere.com/james-penrice-penalty-st-mirren/",
@@ -1998,5 +1993,10 @@
     "at": "2026-11-30T07:50:13+00:00",
     "link": "https://celtsarehere.com/hearts-ultras-celtic-banner-makes-no-sense-for-football-fans/",
     "buffer": "post 6b0d2ab4f861a56d876c19b5 due 2026-11-30T07:50:12.574Z"
+  },
+  "hearts-manager-celtic-penalty": {
+    "at": "2026-11-30T08:33:11+00:00",
+    "link": "https://celtsarehere.com/hearts-manager-celtic-penalty/",
+    "buffer": "post 6b0d34bcc1f25bc865346804 due 2026-11-30T08:33:00.699Z"
   }
 }
