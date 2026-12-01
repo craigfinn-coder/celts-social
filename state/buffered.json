@@ -1,9 +1,4 @@
 {
-  "celtic-propose-re-election-rules": {
-    "at": "2026-11-09T21:26:28+00:00",
-    "link": "https://celtsarehere.com/celtic-propose-re-election-rules/",
-    "buffer": "post 6af23a7a985bb441e7e38be3 due 2026-11-09T21:26:18.199Z"
-  },
   "celtic-fans-asking-question": {
     "at": "2026-11-09T21:58:45+00:00",
     "link": "https://celtsarehere.com/celtic-fans-asking-question/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-01T18:02:38+00:00",
     "link": "https://celtsarehere.com/dundee-vs-celtic-info/",
     "buffer": "post 6b0f0bb42ede42a85ac7be3b due 2026-12-01T18:02:28.490Z"
+  },
+  "nygren-injury-update": {
+    "at": "2026-12-01T19:02:46+00:00",
+    "link": "https://celtsarehere.com/nygren-injury-update/",
+    "buffer": "post 6b0f19ccb1ec587c367f1290 due 2026-12-01T19:02:36.507Z"
   }
 }
