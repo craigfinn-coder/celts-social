@@ -1,9 +1,4 @@
 {
-  "furious-oneill-celtic-kilmarnock": {
-    "at": "2026-11-09T17:40:54+00:00",
-    "link": "https://celtsarehere.com/furious-oneill-celtic-kilmarnock/",
-    "buffer": "post 6af2059e5260c1ff2b152c21 due 2026-11-09T17:40:46.505Z"
-  },
   "baur-celtic-germany-latest": {
     "at": "2026-11-09T18:25:31+00:00",
     "link": "https://celtsarehere.com/baur-celtic-germany-latest/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-01T15:40:59+00:00",
     "link": "https://celtsarehere.com/ross-desmond-top-class-celtic-board-angry-agm/",
     "buffer": "post 6b0eea8a0d7293102dbb3350 due 2026-12-01T15:40:58.076Z"
+  },
+  "busy-man-ross-desmond-dermot-agm-absence": {
+    "at": "2026-12-01T15:55:23+00:00",
+    "link": "https://celtsarehere.com/busy-man-ross-desmond-dermot-agm-absence/",
+    "buffer": "post 6b0eedea207e1c479d095767 due 2026-12-01T15:55:22.691Z"
   }
 }
