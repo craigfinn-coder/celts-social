@@ -1,9 +1,4 @@
 {
-  "idah-celtic-fee-claim": {
-    "at": "2026-11-11T19:20:52+00:00",
-    "link": "https://celtsarehere.com/idah-celtic-fee-claim/",
-    "buffer": "post 6af4c00a80cc5d8ca323e927 due 2026-11-11T19:20:42.823Z"
-  },
   "celtic-star-reveals-bizarre-moment": {
     "at": "2026-11-11T21:02:42+00:00",
     "link": "https://celtsarehere.com/celtic-star-reveals-bizarre-moment/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-03T12:32:27+00:00",
     "link": "https://celtsarehere.com/callum-osmand-celtic-injury/",
     "buffer": "post 6b1161502cb063da83e37b68 due 2026-12-03T12:32:16.893Z"
+  },
+  "rodgers-transfer-request": {
+    "at": "2026-12-03T15:14:54+00:00",
+    "link": "https://celtsarehere.com/rodgers-transfer-request/",
+    "buffer": "post 6b11876850865cf0574b85d3 due 2026-12-03T15:14:48.595Z"
   }
 }
