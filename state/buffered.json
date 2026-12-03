@@ -1,9 +1,4 @@
 {
-  "tisdale-power-celtic": {
-    "at": "2026-11-11T18:33:18+00:00",
-    "link": "https://celtsarehere.com/tisdale-power-celtic/",
-    "buffer": "post 6af4b4e310a0de950dae5e14 due 2026-11-11T18:33:07.941Z"
-  },
   "idah-celtic-fee-claim": {
     "at": "2026-11-11T19:20:52+00:00",
     "link": "https://celtsarehere.com/idah-celtic-fee-claim/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-03T12:11:29+00:00",
     "link": "https://celtsarehere.com/hassan-celtic-future-rumours/",
     "buffer": "post 6b115c675da6c0f64cb365a1 due 2026-12-03T12:11:19.167Z"
+  },
+  "callum-osmand-celtic-injury": {
+    "at": "2026-12-03T12:32:27+00:00",
+    "link": "https://celtsarehere.com/callum-osmand-celtic-injury/",
+    "buffer": "post 6b1161502cb063da83e37b68 due 2026-12-03T12:32:16.893Z"
   }
 }
