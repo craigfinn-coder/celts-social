@@ -1,9 +1,4 @@
 {
-  "joseph-celtic-transfer-process-claim": {
-    "at": "2026-11-11T18:08:00+00:00",
-    "link": "https://celtsarehere.com/joseph-celtic-transfer-process-claim/",
-    "buffer": "post 6af4aef510a0de950dabfac0 due 2026-11-11T18:07:49.697Z"
-  },
   "tisdale-power-celtic": {
     "at": "2026-11-11T18:33:18+00:00",
     "link": "https://celtsarehere.com/tisdale-power-celtic/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-03T11:07:40+00:00",
     "link": "https://celtsarehere.com/rodgers-postecoglou-celtic-comments/",
     "buffer": "post 6b114d718bf2d5522a14f785 due 2026-12-03T11:07:29.960Z"
+  },
+  "hassan-celtic-future-rumours": {
+    "at": "2026-12-03T12:11:29+00:00",
+    "link": "https://celtsarehere.com/hassan-celtic-future-rumours/",
+    "buffer": "post 6b115c675da6c0f64cb365a1 due 2026-12-03T12:11:19.167Z"
   }
 }
