@@ -1,9 +1,4 @@
 {
-  "celtic-manager-target-premiership": {
-    "at": "2026-11-13T12:42:16+00:00",
-    "link": "https://celtsarehere.com/celtic-manager-target-premiership/",
-    "buffer": "post 6af7059f7828e7ae1b0d7185 due 2026-11-13T12:42:08.021Z"
-  },
   "maeda-celtic-confession": {
     "at": "2026-11-13T13:16:56+00:00",
     "link": "https://celtsarehere.com/maeda-celtic-confession/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-04T16:48:23+00:00",
     "link": "https://celtsarehere.com/premier-sports-friday-celtic-announcement/",
     "buffer": "post 6b12eecf41f94409ba161b15 due 2026-12-04T16:48:15.856Z"
+  },
+  "keane-talks-job": {
+    "at": "2026-12-04T17:51:10+00:00",
+    "link": "https://celtsarehere.com/keane-talks-job/",
+    "buffer": "post 6b12fd86806128bcd44393e6 due 2026-12-04T17:51:03.165Z"
   }
 }
