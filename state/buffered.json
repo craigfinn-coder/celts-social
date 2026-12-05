@@ -1,9 +1,4 @@
 {
-  "celtic-trust-questions-desmond": {
-    "at": "2026-11-13T15:12:11+00:00",
-    "link": "https://celtsarehere.com/celtic-trust-questions-desmond/",
-    "buffer": "post 6af728c2d9925e036e3f402b due 2026-11-13T15:12:02.203Z"
-  },
   "celtic-trio-internationals": {
     "at": "2026-11-13T17:51:23+00:00",
     "link": "https://celtsarehere.com/celtic-trio-internationals/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-05T10:47:31+00:00",
     "link": "https://celtsarehere.com/chris-sutton-celtic-contracts/",
     "buffer": "post 6b13ebb98376aa575d390ff2 due 2026-12-05T10:47:21.819Z"
+  },
+  "oneill-january-transfer-u-turn": {
+    "at": "2026-12-05T12:50:47+00:00",
+    "link": "https://celtsarehere.com/oneill-january-transfer-u-turn/",
+    "buffer": "post 6b14089c7e80376477092b93 due 2026-12-05T12:50:36.765Z"
   }
 }
