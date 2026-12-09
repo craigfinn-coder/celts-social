@@ -1,9 +1,4 @@
 {
-  "celtic-striker-target": {
-    "at": "2026-11-19T21:25:18+00:00",
-    "link": "https://celtsarehere.com/celtic-striker-target/",
-    "buffer": "post 6aff69348ba5b0cdc4af29a0 due 2026-11-19T21:25:08.312Z"
-  },
   "neil-lennon-police-statement": {
     "at": "2026-11-19T21:52:11+00:00",
     "link": "https://celtsarehere.com/neil-lennon-police-statement/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-09T22:32:33+00:00",
     "link": "https://celtsarehere.com/nancy-post-celtic-job-offers/",
     "buffer": "post 6b19d6f9d456f1c6e627e9ce due 2026-12-09T22:32:25.839Z"
+  },
+  "sam-johnstone-celtic-weeks-learn": {
+    "at": "2026-12-09T23:28:34+00:00",
+    "link": "https://celtsarehere.com/sam-johnstone-celtic-weeks-learn/",
+    "buffer": "post 6b19e41998a36609c6cadaf0 due 2026-12-09T23:28:25.152Z"
   }
 }
