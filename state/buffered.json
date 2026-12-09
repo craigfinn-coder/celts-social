@@ -1,9 +1,4 @@
 {
-  "celtic-target-injury-setback": {
-    "at": "2026-11-19T18:19:07+00:00",
-    "link": "https://celtsarehere.com/celtic-target-injury-setback/",
-    "buffer": "post 6aff3d931b6185f52e618f9c due 2026-11-19T18:18:59.902Z"
-  },
   "celtic-legend-foodbank-gesture": {
     "at": "2026-11-19T18:33:39+00:00",
     "link": "https://celtsarehere.com/celtic-legend-foodbank-gesture/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-09T19:38:32+00:00",
     "link": "https://celtsarehere.com/oneill-lennon-omonoia/",
     "buffer": "post 6b19ae2d5b79a37652666822 due 2026-12-09T19:38:21.740Z"
+  },
+  "howe-insider-celtic-clue": {
+    "at": "2026-12-09T20:02:32+00:00",
+    "link": "https://celtsarehere.com/howe-insider-celtic-clue/",
+    "buffer": "post 6b19b3cec4e74e9961ab4621 due 2026-12-09T20:02:22.332Z"
   }
 }
