@@ -1,9 +1,4 @@
 {
-  "celtic-star-injury-latest": {
-    "at": "2026-11-18T16:15:29+00:00",
-    "link": "https://celtsarehere.com/celtic-star-injury-latest/",
-    "buffer": "post 6afdcf176a70d040da0590f4 due 2026-11-18T16:15:19.330Z"
-  },
   "mcstay-telling-celtic-directors": {
     "at": "2026-11-18T16:43:12+00:00",
     "link": "https://celtsarehere.com/mcstay-telling-celtic-directors/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-08T23:46:35+00:00",
     "link": "https://celtsarehere.com/luke-mccowan-celtic-quality-gap/",
     "buffer": "post 6b1896d3db94c08c06d2d618 due 2026-12-08T23:46:27.266Z"
+  },
+  "celtic-star-spfl-team-of-the-week": {
+    "at": "2026-12-09T07:23:03+00:00",
+    "link": "https://celtsarehere.com/celtic-star-spfl-team-of-the-week/",
+    "buffer": "post 6b1901cd638e076e19a9ad13 due 2026-12-09T07:22:53.914Z"
   }
 }
