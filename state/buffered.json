@@ -1,9 +1,4 @@
 {
-  "celtic-target-january-price": {
-    "at": "2026-11-18T19:16:40+00:00",
-    "link": "https://celtsarehere.com/celtic-target-january-price/",
-    "buffer": "post 6afdf98e0f7628381fec0a3b due 2026-11-18T19:16:30.597Z"
-  },
   "celtic-duo-setbacks": {
     "at": "2026-11-18T20:02:02+00:00",
     "link": "https://celtsarehere.com/celtic-duo-setbacks/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-09T08:51:48+00:00",
     "link": "https://celtsarehere.com/gordon-strachan-celtic-january-budget/",
     "buffer": "post 6b19169d96abc2fa6e81f749 due 2026-12-09T08:51:41.271Z"
+  },
+  "steven-caulker-celtic-brendan-rodgers": {
+    "at": "2026-12-09T09:11:25+00:00",
+    "link": "https://celtsarehere.com/steven-caulker-celtic-brendan-rodgers/",
+    "buffer": "post 6b191b35a4122246e0f2bbfd due 2026-12-09T09:11:17.131Z"
   }
 }
