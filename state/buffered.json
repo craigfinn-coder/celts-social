@@ -1,9 +1,4 @@
 {
-  "emenalo-celtic-future-latest": {
-    "at": "2026-11-20T17:32:34+00:00",
-    "link": "https://celtsarehere.com/emenalo-celtic-future-latest/",
-    "buffer": "post 6b008428d425f1473afe3f0b due 2026-11-20T17:32:24.527Z"
-  },
   "oneill-celtic-sfa-disagreement": {
     "at": "2026-11-20T21:02:33+00:00",
     "link": "https://celtsarehere.com/oneill-celtic-sfa-disagreement/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T20:24:54+00:00",
     "link": "https://celtsarehere.com/hogh-story-penalty/",
     "buffer": "post 6b1b0a8e299f10b829ec6727 due 2026-12-10T20:24:46.264Z"
+  },
+  "oneill-penalty-admission": {
+    "at": "2026-12-10T20:39:40+00:00",
+    "link": "https://celtsarehere.com/oneill-penalty-admission/",
+    "buffer": "post 6b1b0e0387a8e6ef89713fcb due 2026-12-10T20:39:31.293Z"
   }
 }
