@@ -1,9 +1,4 @@
 {
-  "oneill-celtic-sfa-disagreement": {
-    "at": "2026-11-20T21:02:33+00:00",
-    "link": "https://celtsarehere.com/oneill-celtic-sfa-disagreement/",
-    "buffer": "post 6b00b55f5e993799d82af7eb due 2026-11-20T21:02:23.161Z"
-  },
   "celtic-legend-saturday-tribute": {
     "at": "2026-11-20T22:32:33+00:00",
     "link": "https://celtsarehere.com/celtic-legend-saturday-tribute/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T20:39:40+00:00",
     "link": "https://celtsarehere.com/oneill-penalty-admission/",
     "buffer": "post 6b1b0e0387a8e6ef89713fcb due 2026-12-10T20:39:31.293Z"
+  },
+  "tierney-celtic-warning": {
+    "at": "2026-12-10T20:55:33+00:00",
+    "link": "https://celtsarehere.com/tierney-celtic-warning/",
+    "buffer": "post 6b1b11bc699ba699247bca0f due 2026-12-10T20:55:24.909Z"
   }
 }
