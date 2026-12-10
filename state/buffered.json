@@ -1,9 +1,4 @@
 {
-  "celtic-troll-rangers-christmas-advert": {
-    "at": "2026-11-20T13:04:14+00:00",
-    "link": "https://celtsarehere.com/celtic-troll-rangers-christmas-advert/",
-    "buffer": "post 6b004545fc5b97f0f8085fc8 due 2026-11-20T13:04:05.938Z"
-  },
   "celtic-double-injury-scare": {
     "at": "2026-11-20T13:33:18+00:00",
     "link": "https://celtsarehere.com/celtic-double-injury-scare/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T12:05:03+00:00",
     "link": "https://celtsarehere.com/celtic-news-uel-predicted-omonia/",
     "buffer": "post 6b1a95653481740cea6248da due 2026-12-10T12:04:53.173Z"
+  },
+  "celtic-donovan-ralston-decision": {
+    "at": "2026-12-10T12:54:46+00:00",
+    "link": "https://celtsarehere.com/celtic-donovan-ralston-decision/",
+    "buffer": "post 6b1aa10c68b364e9a61ed2f1 due 2026-12-10T12:54:36.416Z"
   }
 }
