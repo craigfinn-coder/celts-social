@@ -1,9 +1,4 @@
 {
-  "oneil-celtic-star-st-mirren": {
-    "at": "2026-11-20T15:31:44+00:00",
-    "link": "https://celtsarehere.com/oneil-celtic-star-st-mirren/",
-    "buffer": "post 6b0067d5fc5b97f0f8194f9e due 2026-11-20T15:31:33.953Z"
-  },
   "celtic-closure-nearby-fire": {
     "at": "2026-11-20T17:01:46+00:00",
     "link": "https://celtsarehere.com/celtic-closure-nearby-fire/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T18:43:35+00:00",
     "link": "https://celtsarehere.com/sam-johnstone-howler-omonoia-sinisalo/",
     "buffer": "post 6b1af2cd852692b83dfea076 due 2026-12-10T18:43:25.292Z"
+  },
+  "mcgregor-johnstone-celtic-howler": {
+    "at": "2026-12-10T20:08:06+00:00",
+    "link": "https://celtsarehere.com/mcgregor-johnstone-celtic-howler/",
+    "buffer": "post 6b1b069b87a8e6ef896f2827 due 2026-12-10T20:07:56.054Z"
   }
 }
