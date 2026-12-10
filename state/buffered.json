@@ -1,9 +1,4 @@
 {
-  "celtic-legend-saturday-tribute": {
-    "at": "2026-11-20T22:32:33+00:00",
-    "link": "https://celtsarehere.com/celtic-legend-saturday-tribute/",
-    "buffer": "post 6b00ca79dd205ed7799f4150 due 2026-11-20T22:32:25.915Z"
-  },
   "oneill-celtic-baur-van-den-berg": {
     "at": "2026-11-21T08:17:16+00:00",
     "link": "https://celtsarehere.com/oneill-celtic-baur-van-den-berg/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T20:55:33+00:00",
     "link": "https://celtsarehere.com/tierney-celtic-warning/",
     "buffer": "post 6b1b11bc699ba699247bca0f due 2026-12-10T20:55:24.909Z"
+  },
+  "oneill-keane-johnstone-warning": {
+    "at": "2026-12-10T21:15:52+00:00",
+    "link": "https://celtsarehere.com/oneill-keane-johnstone-warning/",
+    "buffer": "post 6b1b1680a4c9558fa2ec7f8a due 2026-12-10T21:15:44.261Z"
   }
 }
