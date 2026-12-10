@@ -1,9 +1,4 @@
 {
-  "celtic-team-news-st-mirren-spfl": {
-    "at": "2026-11-21T10:20:09+00:00",
-    "link": "https://celtsarehere.com/celtic-team-news-st-mirren-spfl/",
-    "buffer": "post 6b017052dd205ed779d94c83 due 2026-11-21T10:20:02.394Z"
-  },
   "celtic-agm-chris-sutton-message": {
     "at": "2026-11-21T11:00:24+00:00",
     "link": "https://celtsarehere.com/celtic-agm-chris-sutton-message/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T23:07:27+00:00",
     "link": "https://celtsarehere.com/johnstone-celtic-dilemma/",
     "buffer": "post 6b1b30a8530e41ba4fe017f0 due 2026-12-10T23:07:20.443Z"
+  },
+  "celtic-end-23-year-wait": {
+    "at": "2026-12-10T23:20:11+00:00",
+    "link": "https://celtsarehere.com/celtic-end-23-year-wait/",
+    "buffer": "post 6b1b33a11f13833596b873f5 due 2026-12-10T23:20:01.403Z"
   }
 }
