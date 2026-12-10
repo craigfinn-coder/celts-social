@@ -1,9 +1,4 @@
 {
-  "sam-johnstone-celtic-future": {
-    "at": "2026-11-21T08:43:40+00:00",
-    "link": "https://celtsarehere.com/sam-johnstone-celtic-future/",
-    "buffer": "post 6b0159b251027662450b1f18 due 2026-11-21T08:43:30.223Z"
-  },
   "oneill-hassan-celtic-rumours": {
     "at": "2026-11-21T09:13:04+00:00",
     "link": "https://celtsarehere.com/oneill-hassan-celtic-rumours/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-10T21:26:37+00:00",
     "link": "https://celtsarehere.com/mcgregor-unseen-penalty-intervention/",
     "buffer": "post 6b1b1903699ba699247e4bfa due 2026-12-10T21:26:27.882Z"
+  },
+  "yang-honest-message": {
+    "at": "2026-12-10T21:38:23+00:00",
+    "link": "https://celtsarehere.com/yang-honest-message/",
+    "buffer": "post 6b1b1bc8299f10b829f15f8d due 2026-12-10T21:38:16.040Z"
   }
 }
