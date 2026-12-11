@@ -1,9 +1,4 @@
 {
-  "nygren-injury-latest": {
-    "at": "2026-11-21T14:30:05+00:00",
-    "link": "https://celtsarehere.com/nygren-injury-latest/",
-    "buffer": "post 6b01aae2d5eabfb8cc392a22 due 2026-11-21T14:29:54.851Z"
-  },
   "celtic-fans-rave": {
     "at": "2026-11-21T17:44:56+00:00",
     "link": "https://celtsarehere.com/celtic-fans-rave/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-11T08:00:35+00:00",
     "link": "https://celtsarehere.com/rangers-ultra-jailed-ibrox-steward/",
     "buffer": "post 6b1bad98623bb28540560d26 due 2026-12-11T08:00:25.077Z"
+  },
+  "hogh-celtic-europa-league-goal": {
+    "at": "2026-12-11T08:03:45+00:00",
+    "link": "https://celtsarehere.com/hogh-celtic-europa-league-goal/",
+    "buffer": "post 6b1bae5f661563a3c291174a due 2026-12-11T08:03:43.974Z"
   }
 }
