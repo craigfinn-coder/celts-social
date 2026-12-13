@@ -1,9 +1,4 @@
 {
-  "celtic-stat-emerges": {
-    "at": "2026-11-23T21:33:33+00:00",
-    "link": "https://celtsarehere.com/celtic-stat-emerges/",
-    "buffer": "post 6b04b12358d65b8ef8cdd078 due 2026-11-23T21:33:23.755Z"
-  },
   "celtic-women-scottish-cup-draw": {
     "at": "2026-11-23T22:00:00+00:00",
     "link": "https://celtsarehere.com/celtic-women-scottish-cup-draw/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-13T18:38:33+00:00",
     "link": "https://celtsarehere.com/joel-mvuka-champion-bodo-glimt/",
     "buffer": "post 6b1ee6224e5641fbccdc1b71 due 2026-12-13T18:38:26.646Z"
+  },
+  "celtic-players-london-train-break": {
+    "at": "2026-12-13T18:52:05+00:00",
+    "link": "https://celtsarehere.com/celtic-players-london-train-break/",
+    "buffer": "post 6b1ee94acc218f1d97c19382 due 2026-12-13T18:51:54.970Z"
   }
 }
