@@ -1,9 +1,4 @@
 {
-  "celtic-women-scottish-cup-draw": {
-    "at": "2026-11-23T22:00:00+00:00",
-    "link": "https://celtsarehere.com/celtic-women-scottish-cup-draw/",
-    "buffer": "post 6b04b758f72f10e18836f924 due 2026-11-23T21:59:52.187Z"
-  },
   "mcgowan-doubt-celtic-trio-future": {
     "at": "2026-11-23T22:32:26+00:00",
     "link": "https://celtsarehere.com/mcgowan-doubt-celtic-trio-future/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-13T18:52:05+00:00",
     "link": "https://celtsarehere.com/celtic-players-london-train-break/",
     "buffer": "post 6b1ee94acc218f1d97c19382 due 2026-12-13T18:51:54.970Z"
+  },
+  "paul-mcstay-oneill-january": {
+    "at": "2026-12-13T19:00:35+00:00",
+    "link": "https://celtsarehere.com/paul-mcstay-oneill-january/",
+    "buffer": "post 6b1eeb485f81751efe248333 due 2026-12-13T19:00:25.150Z"
   }
 }
