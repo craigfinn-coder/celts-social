@@ -1,9 +1,4 @@
 {
-  "mcgowan-celtic-signing-exit": {
-    "at": "2026-11-23T17:45:27+00:00",
-    "link": "https://celtsarehere.com/mcgowan-celtic-signing-exit/",
-    "buffer": "post 6b047badff0a846b7fad9f0f due 2026-11-23T17:45:17.575Z"
-  },
   "celtic-sfa-disagreement-latest": {
     "at": "2026-11-23T19:31:38+00:00",
     "link": "https://celtsarehere.com/celtic-sfa-disagreement-latest/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-13T12:01:44+00:00",
     "link": "https://celtsarehere.com/jahmai-simpson-pusey-koln-every-match/",
     "buffer": "post 6b1e891d4e5641fbccbca09b due 2026-12-13T12:01:33.757Z"
+  },
+  "shannon-mcgregor-celtic-women-aberdeen": {
+    "at": "2026-12-13T15:56:41+00:00",
+    "link": "https://celtsarehere.com/shannon-mcgregor-celtic-women-aberdeen/",
+    "buffer": "post 6b1ec02fcc218f1d97b3f976 due 2026-12-13T15:56:31.340Z"
   }
 }
