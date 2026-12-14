@@ -12,7 +12,8 @@ don't get 20 cards in one go:
 Regenerate a card by hand for any article:
     python src/poll.py --url https://celtsarehere.com/some-article/
 
-Override the headline (for when the SEO title isn't the social hook):
+Override the headline (for when the SEO title isn't the social hook).
+Normally not needed: the "Facebook headline" box in WordPress does this.
     python src/poll.py --url https://... --headline "Your Punchier Line"
 """
 
@@ -313,8 +314,22 @@ def rclone_upload(paths: list[Path]) -> None:
 # the job
 # --------------------------------------------------------------------------
 
+def social_headline(post: dict) -> str:
+    """The headline for the card and the Facebook/X post.
+
+    Writers can fill a separate "Facebook headline" box in WordPress (post
+    meta cah_fb_headline, exposed in the REST "meta" object). It can tease;
+    the article's own title stays clear for Google. Blank box -> the title.
+    """
+    meta = post.get("meta")
+    fb = meta.get("cah_fb_headline") if isinstance(meta, dict) else None
+    if isinstance(fb, str) and fb.strip():
+        return fb.strip()
+    return (post.get("title") or {}).get("rendered", "")
+
+
 def process(post: dict, headline_override: str | None = None) -> list[Path]:
-    title = headline_override or (post.get("title") or {}).get("rendered", "")
+    title = headline_override or social_headline(post)
     link = post.get("link", "")
     img_url = featured_image_url(post)
 
