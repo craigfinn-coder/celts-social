@@ -1,9 +1,4 @@
 {
-  "auston-trusty-celtic-usa-best-xi": {
-    "at": "2026-11-26T11:50:11+00:00",
-    "link": "https://celtsarehere.com/auston-trusty-celtic-usa-best-xi/",
-    "buffer": "post 6b081ce9891bf99d22e5f9b7 due 2026-11-26T11:50:01.454Z"
-  },
   "oxlade-chamberlain-celtic-torreense": {
     "at": "2026-11-26T12:27:55+00:00",
     "link": "https://celtsarehere.com/oxlade-chamberlain-celtic-torreense/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-15T22:08:22+00:00",
     "link": "https://celtsarehere.com/celtic-b-clyde-glasgow-cup-final/",
     "buffer": "post 6b21ba4ccb7ccd937799553f due 2026-12-15T22:08:12.802Z"
+  },
+  "celtic-supporters-ltd-board-challenge": {
+    "at": "2026-12-15T22:25:07+00:00",
+    "link": "https://celtsarehere.com/celtic-supporters-ltd-board-challenge/",
+    "buffer": "post 6b21be38cb7ccd93779a9ef3 due 2026-12-15T22:24:56.932Z"
   }
 }
