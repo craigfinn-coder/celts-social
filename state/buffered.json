@@ -1,9 +1,4 @@
 {
-  "celtic-shock-wednesday-night-announcement": {
-    "at": "2026-11-25T17:05:04+00:00",
-    "link": "https://celtsarehere.com/celtic-shock-wednesday-night-announcement/",
-    "buffer": "post 6b0715359f4352f3508d03df due 2026-11-25T17:04:53.703Z"
-  },
   "pluto-data-celtic": {
     "at": "2026-11-25T18:12:56+00:00",
     "link": "https://celtsarehere.com/pluto-data-celtic/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-15T08:41:06+00:00",
     "link": "https://celtsarehere.com/celtic-19-game-unbeaten-pittodrie/",
     "buffer": "post 6b20fd1a9500d71027400af6 due 2026-12-15T08:40:58.256Z"
+  },
+  "usg-celtic-away-fans-allocation": {
+    "at": "2026-12-15T09:12:32+00:00",
+    "link": "https://celtsarehere.com/usg-celtic-away-fans-allocation/",
+    "buffer": "post 6b21047886ed1d8247591564 due 2026-12-15T09:12:24.314Z"
   }
 }
