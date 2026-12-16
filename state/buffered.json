@@ -1,9 +1,4 @@
 {
-  "sky-sports-celtic-announcement": {
-    "at": "2026-11-27T15:12:11+00:00",
-    "link": "https://celtsarehere.com/sky-sports-celtic-announcement/",
-    "buffer": "post 6b099dc132c212878fde6538 due 2026-11-27T15:12:01.416Z"
-  },
   "jota-fitness-latest": {
     "at": "2026-11-27T15:23:32+00:00",
     "link": "https://celtsarehere.com/jota-fitness-latest/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-16T20:03:04+00:00",
     "link": "https://celtsarehere.com/bursaspor-respond-fenerbahce-interest-kelechi-iheanacho/",
     "buffer": "post 6b22ee6ec1701d6494a34563 due 2026-12-16T20:02:54.779Z"
+  },
+  "paok-fedor-lapoukhov": {
+    "at": "2026-12-16T21:02:32+00:00",
+    "link": "https://celtsarehere.com/paok-fedor-lapoukhov/",
+    "buffer": "post 6b22fc5d442db314fa03f8b9 due 2026-12-16T21:02:21.872Z"
   }
 }
