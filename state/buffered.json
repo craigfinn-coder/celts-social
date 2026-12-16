@@ -1,9 +1,4 @@
 {
-  "duran-celtic-europa-league-win": {
-    "at": "2026-11-27T09:34:47+00:00",
-    "link": "https://celtsarehere.com/duran-celtic-europa-league-win/",
-    "buffer": "post 6b094ead049983dcfba7fa8a due 2026-11-27T09:34:37.690Z"
-  },
   "celtic-gavin-strachan-west-brom": {
     "at": "2026-11-27T10:29:50+00:00",
     "link": "https://celtsarehere.com/celtic-gavin-strachan-west-brom/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-16T17:16:29+00:00",
     "link": "https://celtsarehere.com/lennon-door-celtic-return/",
     "buffer": "post 6b22c763f904783f6676a706 due 2026-12-16T17:16:19.465Z"
+  },
+  "shim-mheuka-chelsea-recall-clause": {
+    "at": "2026-12-16T17:51:53+00:00",
+    "link": "https://celtsarehere.com/shim-mheuka-chelsea-recall-clause/",
+    "buffer": "post 6b22cfb01ef302c184301189 due 2026-12-16T17:51:44.708Z"
   }
 }
