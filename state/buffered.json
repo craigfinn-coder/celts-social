@@ -1,9 +1,4 @@
 {
-  "celtic-jota-europa-return": {
-    "at": "2026-11-27T07:57:17+00:00",
-    "link": "https://celtsarehere.com/celtic-jota-europa-return/",
-    "buffer": "post 6b0937d31fd46e62e724893e due 2026-11-27T07:57:07.188Z"
-  },
   "sutton-celtic-europa-league": {
     "at": "2026-11-27T08:26:51+00:00",
     "link": "https://celtsarehere.com/sutton-celtic-europa-league/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-16T15:42:38+00:00",
     "link": "https://celtsarehere.com/spfl-tv-deal-celtic-sky/",
     "buffer": "post 6b22b16460070559a15c0451 due 2026-12-16T15:42:28.378Z"
+  },
+  "kuhn-celtic-question": {
+    "at": "2026-12-16T16:53:18+00:00",
+    "link": "https://celtsarehere.com/kuhn-celtic-question/",
+    "buffer": "post 6b22c1f6f082642e832ce519 due 2026-12-16T16:53:10.451Z"
   }
 }
