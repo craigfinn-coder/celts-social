@@ -1,9 +1,4 @@
 {
-  "carter-vickers-injury-latest": {
-    "at": "2026-11-26T22:13:42+00:00",
-    "link": "https://celtsarehere.com/carter-vickers-injury-latest/",
-    "buffer": "post 6b08af0c82b7c4bc1655e9c4 due 2026-11-26T22:13:32.619Z"
-  },
   "jota-celtic-revelation": {
     "at": "2026-11-26T22:32:30+00:00",
     "link": "https://celtsarehere.com/jota-celtic-revelation/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-16T11:32:31+00:00",
     "link": "https://celtsarehere.com/benjamin-tahirovic-no-celtic-move/",
     "buffer": "post 6b2276c641a6a8b0dcfd0fe1 due 2026-12-16T11:32:22.521Z"
+  },
+  "simon-jordan-celtic-decline": {
+    "at": "2026-12-16T12:02:45+00:00",
+    "link": "https://celtsarehere.com/simon-jordan-celtic-decline/",
+    "buffer": "post 6b227ddbb0e87a7d3af893bc due 2026-12-16T12:02:35.452Z"
   }
 }
