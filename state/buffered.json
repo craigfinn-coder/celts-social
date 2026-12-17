@@ -1,9 +1,4 @@
 {
-  "celtic-hearts-tv-team-news-spfl": {
-    "at": "2026-11-28T19:02:33+00:00",
-    "link": "https://celtsarehere.com/celtic-hearts-tv-team-news-spfl/",
-    "buffer": "post 6b0b25405e276ead9fc7717d due 2026-11-28T19:02:24.170Z"
-  },
   "celtic-bolingoli-retirement": {
     "at": "2026-11-28T20:02:31+00:00",
     "link": "https://celtsarehere.com/celtic-bolingoli-retirement/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-17T16:06:39+00:00",
     "link": "https://celtsarehere.com/mcinnes-walsh-oneill-charge/",
     "buffer": "post 6b2408844185d867b42d9e25 due 2026-12-17T16:06:28.972Z"
+  },
+  "colby-donovan-rangers": {
+    "at": "2026-12-17T16:32:57+00:00",
+    "link": "https://celtsarehere.com/colby-donovan-rangers/",
+    "buffer": "post 6b240eb26fe8550da15f7113 due 2026-12-17T16:32:50.161Z"
   }
 }
