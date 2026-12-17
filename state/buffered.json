@@ -1,9 +1,4 @@
 {
-  "celtic-scottish-cup-draw": {
-    "at": "2026-11-28T16:02:32+00:00",
-    "link": "https://celtsarehere.com/celtic-scottish-cup-draw/",
-    "buffer": "post 6b0afb0db9b186a7f7b94ade due 2026-11-28T16:02:21.986Z"
-  },
   "celtic-green-brigade-lawyer": {
     "at": "2026-11-28T17:02:31+00:00",
     "link": "https://celtsarehere.com/celtic-green-brigade-lawyer/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-17T13:04:18+00:00",
     "link": "https://celtsarehere.com/celtic-emenalo-training/",
     "buffer": "post 6b23ddc885b0c3dcb1363312 due 2026-12-17T13:04:08.533Z"
+  },
+  "celtic-motherwell-boxing-day-tickets-sold-out": {
+    "at": "2026-12-17T15:15:19+00:00",
+    "link": "https://celtsarehere.com/celtic-motherwell-boxing-day-tickets-sold-out/",
+    "buffer": "post 6b23fc7d43faec031b78a61f due 2026-12-17T15:15:10.085Z"
   }
 }
