@@ -1,9 +1,4 @@
 {
-  "celtic-carter-vickers-murray-update": {
-    "at": "2026-11-28T08:59:15+00:00",
-    "link": "https://celtsarehere.com/celtic-carter-vickers-murray-update/",
-    "buffer": "post 6b0a97dbced9496800ab8929 due 2026-11-28T08:59:07.381Z"
-  },
   "celtic-scottish-cup-draw": {
     "at": "2026-11-28T16:02:32+00:00",
     "link": "https://celtsarehere.com/celtic-scottish-cup-draw/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-17T12:24:49+00:00",
     "link": "https://celtsarehere.com/celtic-artur-boruc-glasgow-return/",
     "buffer": "post 6b23d4883831f3399ed86ef7 due 2026-12-17T12:24:40.717Z"
+  },
+  "celtic-emenalo-training": {
+    "at": "2026-12-17T13:04:18+00:00",
+    "link": "https://celtsarehere.com/celtic-emenalo-training/",
+    "buffer": "post 6b23ddc885b0c3dcb1363312 due 2026-12-17T13:04:08.533Z"
   }
 }
