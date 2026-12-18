@@ -1,9 +1,4 @@
 {
-  "celtic-group-agm-warning": {
-    "at": "2026-11-29T12:45:53+00:00",
-    "link": "https://celtsarehere.com/celtic-group-agm-warning/",
-    "buffer": "post 6b0c1e77b0c89c1e602c4b66 due 2026-11-29T12:45:43.336Z"
-  },
   "celtic-star-gesture-hearts": {
     "at": "2026-11-29T13:23:59+00:00",
     "link": "https://celtsarehere.com/celtic-star-gesture-hearts/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-18T09:21:52+00:00",
     "link": "https://celtsarehere.com/boruc-glasgow-event-update/",
     "buffer": "post 6b24fb28b91efb231729310e due 2026-12-18T09:21:44.751Z"
+  },
+  "simpson-pusey-bundesliga-celtic": {
+    "at": "2026-12-18T10:06:04+00:00",
+    "link": "https://celtsarehere.com/simpson-pusey-bundesliga-celtic/",
+    "buffer": "post 6b250583d38ef6b53930d820 due 2026-12-18T10:05:55.147Z"
   }
 }
