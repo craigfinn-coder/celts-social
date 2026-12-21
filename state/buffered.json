@@ -1,9 +1,4 @@
 {
-  "desmond-celtic-role": {
-    "at": "2026-12-02T18:17:45+00:00",
-    "link": "https://celtsarehere.com/desmond-celtic-role/",
-    "buffer": "post 6b1060bf9413c837ec019b2a due 2026-12-02T18:17:35.477Z"
-  },
   "mcgowan-nicholson-revelation": {
     "at": "2026-12-02T18:17:57+00:00",
     "link": "https://celtsarehere.com/mcgowan-nicholson-revelation/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-21T19:18:12+00:00",
     "link": "https://celtsarehere.com/benjamin-nygren-kris-boyd-chris-sutton/",
     "buffer": "post 6b297b6b09c616b361b21210 due 2026-12-21T19:18:03.288Z"
+  },
+  "celtic-boxing-day-record": {
+    "at": "2026-12-21T20:00:20+00:00",
+    "link": "https://celtsarehere.com/celtic-boxing-day-record/",
+    "buffer": "post 6b29854bc68fac9a27b48c3f due 2026-12-21T20:00:11.715Z"
   }
 }
