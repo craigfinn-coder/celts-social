@@ -1,9 +1,4 @@
 {
-  "mcgowan-celtic-warning": {
-    "at": "2026-12-02T15:59:41+00:00",
-    "link": "https://celtsarehere.com/mcgowan-celtic-warning/",
-    "buffer": "post 6b104062d6a04e456adf21dc due 2026-12-02T15:59:30.874Z"
-  },
   "nicholson-post-agm-comments": {
     "at": "2026-12-02T16:40:37+00:00",
     "link": "https://celtsarehere.com/nicholson-post-agm-comments/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-21T17:16:29+00:00",
     "link": "https://celtsarehere.com/joel-van-den-berg-oneill-message/",
     "buffer": "post 6b295ee485150c57a8ff1195 due 2026-12-21T17:16:20.141Z"
+  },
+  "joel-van-den-berg-europa-league": {
+    "at": "2026-12-21T18:19:04+00:00",
+    "link": "https://celtsarehere.com/joel-van-den-berg-europa-league/",
+    "buffer": "post 6b296d8de64b62e1bd15e0bd due 2026-12-21T18:18:54.050Z"
   }
 }
