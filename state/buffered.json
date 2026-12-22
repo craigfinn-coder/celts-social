@@ -1,9 +1,4 @@
 {
-  "celtic-half-time-message": {
-    "at": "2026-12-02T22:39:37+00:00",
-    "link": "https://celtsarehere.com/celtic-half-time-message/",
-    "buffer": "post 6b109e229016108ad1fe1c1c due 2026-12-02T22:39:30.227Z"
-  },
   "osmand-injury-update": {
     "at": "2026-12-02T22:43:42+00:00",
     "link": "https://celtsarehere.com/osmand-injury-update/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-22T07:51:36+00:00",
     "link": "https://celtsarehere.com/chris-sutton-celtic-transfer-january-goalkeeper/",
     "buffer": "post 6b2a2bfe57f52dcb110c9bfd due 2026-12-22T07:51:26.833Z"
+  },
+  "amin-chiakha-vietnam-celtic": {
+    "at": "2026-12-22T08:32:39+00:00",
+    "link": "https://celtsarehere.com/amin-chiakha-vietnam-celtic/",
+    "buffer": "post 6b2a359f83d86b2a4aeb677a due 2026-12-22T08:32:31.449Z"
   }
 }
