@@ -1,9 +1,4 @@
 {
-  "oneill-celtic-long-term-plan": {
-    "at": "2026-12-03T16:36:11+00:00",
-    "link": "https://celtsarehere.com/oneill-celtic-long-term-plan/",
-    "buffer": "post 6b119a72c1fb4917667486f7 due 2026-12-03T16:36:03.045Z"
-  },
   "ange-postecoglou-hits-back": {
     "at": "2026-12-03T17:05:28+00:00",
     "link": "https://celtsarehere.com/ange-postecoglou-hits-back/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-23T08:30:56+00:00",
     "link": "https://celtsarehere.com/lucas-clearie-celtic-stats/",
     "buffer": "post 6b2b86b6d2c51bc3824e40f5 due 2026-12-23T08:30:46.296Z"
+  },
+  "celtic-park-boxing-day-trains-buses": {
+    "at": "2026-12-23T08:53:49+00:00",
+    "link": "https://celtsarehere.com/celtic-park-boxing-day-trains-buses/",
+    "buffer": "post 6b2b8c13f246ed45ed073caa due 2026-12-23T08:53:39.264Z"
   }
 }
