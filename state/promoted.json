@@ -1,11 +1,4 @@
 {
-  "celtics-unseen-announcement": {
-    "at": "2026-10-14T08:50:16+00:00",
-    "views": 774,
-    "link": "https://celtsarehere.com/celtics-unseen-announcement/",
-    "mode": "shareNow",
-    "buffer": "post 6acf4249ff1b8c5cdfcaaa64 due 2026-10-14T08:50:17.505Z"
-  },
   "next-celtic-manager-lined-up": {
     "at": "2026-10-14T10:50:13+00:00",
     "views": 836,
@@ -3044,5 +3037,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2bfbd1f32c7232f939049e due 2026-12-23T16:50:25.510Z",
     "x": "post 6b2bfbdcdd84ee16c209b1d1 due 2026-12-23T16:50:36.182Z"
+  },
+  "ange-postecoglou-saudi-super-cup-al-nassr": {
+    "at": "2026-12-23T19:50:49+00:00",
+    "views": 504,
+    "link": "https://celtsarehere.com/ange-postecoglou-saudi-super-cup-al-nassr/",
+    "mode": "shareNow",
+    "buffer": "post 6b2c261ac060091c448465ef due 2026-12-23T19:50:50.086Z",
+    "x": "post 6b2c262219ced2050a698217 due 2026-12-23T19:50:58.618Z"
   }
 }
