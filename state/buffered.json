@@ -1,9 +1,4 @@
 {
-  "celtic-insider-transfer-latest": {
-    "at": "2026-12-03T21:02:28+00:00",
-    "link": "https://celtsarehere.com/celtic-insider-transfer-latest/",
-    "buffer": "post 6b11d8e33cf01cc43cb704c1 due 2026-12-03T21:02:27.686Z"
-  },
   "omonoia-celtic-ticket-restrictions": {
     "at": "2026-12-03T22:32:34+00:00",
     "link": "https://celtsarehere.com/omonoia-celtic-ticket-restrictions/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-23T18:19:58+00:00",
     "link": "https://celtsarehere.com/ange-postecoglou-saudi-super-cup-al-nassr/",
     "buffer": "post 6b2c10c433bf98afa2f53eae due 2026-12-23T18:19:48.096Z"
+  },
+  "celtic-marseille-tickets-french-fans-claim": {
+    "at": "2026-12-23T19:50:26+00:00",
+    "link": "https://celtsarehere.com/celtic-marseille-tickets-french-fans-claim/",
+    "buffer": "post 6b2c25fac060091c44845935 due 2026-12-23T19:50:18.741Z"
   }
 }
