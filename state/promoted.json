@@ -1,11 +1,4 @@
 {
-  "celtic-investment-interest": {
-    "at": "2026-10-14T07:50:14+00:00",
-    "views": 1877,
-    "link": "https://celtsarehere.com/celtic-investment-interest/",
-    "mode": "shareNow",
-    "buffer": "post 6acf3437b610c3011fa720ed due 2026-10-14T07:50:15.314Z"
-  },
   "celtics-unseen-announcement": {
     "at": "2026-10-14T08:50:16+00:00",
     "views": 774,
@@ -3043,5 +3036,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2bdfaf99c01d442d5e7bb3 due 2026-12-23T14:50:23.975Z",
     "x": "post 6b2bdfba3719547220047ab2 due 2026-12-23T14:50:34.612Z"
+  },
+  "callum-mcgregor-injury-update-motherwell-ibrox": {
+    "at": "2026-12-23T16:50:24+00:00",
+    "views": 545,
+    "link": "https://celtsarehere.com/callum-mcgregor-injury-update-motherwell-ibrox/",
+    "mode": "shareNow",
+    "buffer": "post 6b2bfbd1f32c7232f939049e due 2026-12-23T16:50:25.510Z",
+    "x": "post 6b2bfbdcdd84ee16c209b1d1 due 2026-12-23T16:50:36.182Z"
   }
 }
