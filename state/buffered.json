@@ -1,9 +1,4 @@
 {
-  "celtic-thursday-evening-announcement": {
-    "at": "2026-12-03T17:35:42+00:00",
-    "link": "https://celtsarehere.com/celtic-thursday-evening-announcement/",
-    "buffer": "post 6b11a8642e1af4351943c8b7 due 2026-12-03T17:35:32.458Z"
-  },
   "scales-board-admission": {
     "at": "2026-12-03T18:21:04+00:00",
     "link": "https://celtsarehere.com/scales-board-admission/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-23T10:17:25+00:00",
     "link": "https://celtsarehere.com/celtic-transfer-report-alvarez/",
     "buffer": "post 6b2b9facbb9e79a598e6bd5a due 2026-12-23T10:17:16.151Z"
+  },
+  "martin-oneill-sfa-charge-celtic-statement": {
+    "at": "2026-12-23T13:11:05+00:00",
+    "link": "https://celtsarehere.com/martin-oneill-sfa-charge-celtic-statement/",
+    "buffer": "post 6b2bc85f2bffa8fa055e3e81 due 2026-12-23T13:10:55.405Z"
   }
 }
