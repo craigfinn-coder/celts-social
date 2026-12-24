@@ -1,9 +1,4 @@
 {
-  "oneill-board-transfer-pledge": {
-    "at": "2026-12-04T14:27:01+00:00",
-    "link": "https://celtsarehere.com/oneill-board-transfer-pledge/",
-    "buffer": "post 6b12cdacb4aacbb220645846 due 2026-12-04T14:26:52.253Z"
-  },
   "nygren-return-latest": {
     "at": "2026-12-04T15:02:32+00:00",
     "link": "https://celtsarehere.com/nygren-return-latest/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-24T19:38:33+00:00",
     "link": "https://celtsarehere.com/gedeon-diaz-celtic-brighton-colo-colo/",
     "buffer": "post 6b2d74afa2e993389502c2b6 due 2026-12-24T19:38:23.672Z"
+  },
+  "ex-celtic-free-agents-christmas": {
+    "at": "2026-12-24T20:00:40+00:00",
+    "link": "https://celtsarehere.com/ex-celtic-free-agents-christmas/",
+    "buffer": "post 6b2d79dda2e993389504bbd7 due 2026-12-24T20:00:29.492Z"
   }
 }
