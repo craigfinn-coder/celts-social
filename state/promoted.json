@@ -1,11 +1,4 @@
 {
-  "oneill-carter-vickers-injury-concern": {
-    "at": "2026-10-15T08:50:18+00:00",
-    "views": 534,
-    "link": "https://celtsarehere.com/oneill-carter-vickers-injury-concern/",
-    "mode": "shareNow",
-    "buffer": "post 6ad093cb62b039d57d4a27a7 due 2026-10-15T08:50:19.300Z"
-  },
   "duran-celtic-benfica-europa-league": {
     "at": "2026-10-15T09:50:15+00:00",
     "views": 523,
@@ -3049,5 +3042,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2d697dbc1a406ff0b815ef due 2026-12-24T18:50:37.256Z",
     "x": "post 6b2d69877d6a8c0c22891ac1 due 2026-12-24T18:50:47.070Z"
+  },
+  "ex-celtic-free-agents-christmas": {
+    "at": "2026-12-24T21:50:21+00:00",
+    "views": 527,
+    "link": "https://celtsarehere.com/ex-celtic-free-agents-christmas/",
+    "mode": "shareNow",
+    "buffer": "post 6b2d939e7d6a8c0c22982919 due 2026-12-24T21:50:22.450Z",
+    "x": "post 6b2d93a9799bc4be8f404ede due 2026-12-24T21:50:33.392Z"
   }
 }
