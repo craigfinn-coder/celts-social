@@ -1,11 +1,4 @@
 {
-  "duran-celtic-benfica-europa-league": {
-    "at": "2026-10-15T09:50:15+00:00",
-    "views": 523,
-    "link": "https://celtsarehere.com/duran-celtic-benfica-europa-league/",
-    "mode": "shareNow",
-    "buffer": "post 6ad0a1d8d3c0a05adb08a18a due 2026-10-15T09:50:16.154Z"
-  },
   "hibernian-celtic-spfl-statement": {
     "at": "2026-10-15T11:50:19+00:00",
     "views": 961,
@@ -3050,5 +3043,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2d939e7d6a8c0c22982919 due 2026-12-24T21:50:22.450Z",
     "x": "post 6b2d93a9799bc4be8f404ede due 2026-12-24T21:50:33.392Z"
+  },
+  "gedeon-diaz-celtic-brighton-colo-colo": {
+    "at": "2026-12-24T22:50:21+00:00",
+    "views": 783,
+    "link": "https://celtsarehere.com/gedeon-diaz-celtic-brighton-colo-colo/",
+    "mode": "shareNow",
+    "buffer": "post 6b2da1ae799bc4be8f450442 due 2026-12-24T22:50:22.516Z",
+    "x": "post 6b2da1b67d6a8c0c229cd6d9 due 2026-12-24T22:50:31.021Z"
   }
 }
