@@ -1,9 +1,4 @@
 {
-  "nygren-return-latest": {
-    "at": "2026-12-04T15:02:32+00:00",
-    "link": "https://celtsarehere.com/nygren-return-latest/",
-    "buffer": "post 6b12d5ff04d3ea9ea638ef8c due 2026-12-04T15:02:23.715Z"
-  },
   "celtic-transfer-target-role": {
     "at": "2026-12-04T16:10:54+00:00",
     "link": "https://celtsarehere.com/celtic-transfer-target-role/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-24T20:00:40+00:00",
     "link": "https://celtsarehere.com/ex-celtic-free-agents-christmas/",
     "buffer": "post 6b2d79dda2e993389504bbd7 due 2026-12-24T20:00:29.492Z"
+  },
+  "josip-juranovic-free-transfer-january": {
+    "at": "2026-12-24T22:19:09+00:00",
+    "link": "https://celtsarehere.com/josip-juranovic-free-transfer-january/",
+    "buffer": "post 6b2d9a56a2e99338950f8cba due 2026-12-24T22:19:02.150Z"
   }
 }
