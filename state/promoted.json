@@ -1,11 +1,4 @@
 {
-  "celtic-training-latest": {
-    "at": "2026-10-14T11:50:14+00:00",
-    "views": 1173,
-    "link": "https://celtsarehere.com/celtic-training-latest/",
-    "mode": "shareNow",
-    "buffer": "post 6acf6c7767dda1d44c1a4afb due 2026-10-14T11:50:15.622Z"
-  },
   "celtic-stars-miss-training-benfica": {
     "at": "2026-10-14T12:50:13+00:00",
     "views": 949,
@@ -3046,5 +3039,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2c421e19ced2050a733687 due 2026-12-23T21:50:22.303Z",
     "x": "post 6b2c42272880381f19171d0a due 2026-12-23T21:50:31.930Z"
+  },
+  "duran-celtic-form": {
+    "at": "2026-12-24T12:50:27+00:00",
+    "views": 512,
+    "link": "https://celtsarehere.com/duran-celtic-form/",
+    "mode": "shareNow",
+    "buffer": "post 6b2d1514f3f624c49fe03d90 due 2026-12-24T12:50:28.423Z",
+    "x": "post 6b2d151da67e7d5caa925ee2 due 2026-12-24T12:50:37.929Z"
   }
 }
