@@ -1,9 +1,4 @@
 {
-  "keane-talks-job": {
-    "at": "2026-12-04T17:51:10+00:00",
-    "link": "https://celtsarehere.com/keane-talks-job/",
-    "buffer": "post 6b12fd86806128bcd44393e6 due 2026-12-04T17:51:03.165Z"
-  },
   "callum-mcgregor-celtic-future": {
     "at": "2026-12-04T18:47:01+00:00",
     "link": "https://celtsarehere.com/callum-mcgregor-celtic-future/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-25T14:02:44+00:00",
     "link": "https://celtsarehere.com/celtic-park-christmas-day-brother-walfrid/",
     "buffer": "post 6b2e777bb153ef714d2f56e9 due 2026-12-25T14:02:35.547Z"
+  },
+  "celtic-christmas-hospital-visit": {
+    "at": "2026-12-25T18:02:35+00:00",
+    "link": "https://celtsarehere.com/celtic-christmas-hospital-visit/",
+    "buffer": "post 6b2eafb32b0a871074e94869 due 2026-12-25T18:02:27.692Z"
   }
 }
