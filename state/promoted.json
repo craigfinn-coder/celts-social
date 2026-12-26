@@ -1,11 +1,4 @@
 {
-  "oneill-celtic-change-benfica": {
-    "at": "2026-10-15T14:50:14+00:00",
-    "views": 677,
-    "link": "https://celtsarehere.com/oneill-celtic-change-benfica/",
-    "mode": "shareNow",
-    "buffer": "post 6ad0e827b64fbd45c4f83355 due 2026-10-15T14:50:15.191Z"
-  },
   "celtic-rangers-transfer-gap": {
     "at": "2026-10-15T16:50:16+00:00",
     "views": 804,
@@ -3053,5 +3046,13 @@
     "mode": "shareNow",
     "buffer": "post 6b2fa9fc73b72b98a417759f due 2026-12-26T11:50:20.151Z",
     "x": "post 6b2faa056a8dfd2bf7318ec3 due 2026-12-26T11:50:29.777Z"
+  },
+  "oneill-celtic-transfer-update-pluto-analytics": {
+    "at": "2026-12-26T12:50:23+00:00",
+    "views": 608,
+    "link": "https://celtsarehere.com/oneill-celtic-transfer-update-pluto-analytics/",
+    "mode": "shareNow",
+    "buffer": "post 6b2fb8103b7750b7eafc9616 due 2026-12-26T12:50:24.369Z",
+    "x": "post 6b2fb8192b0a87107441d2fe due 2026-12-26T12:50:33.974Z"
   }
 }
