@@ -1,11 +1,4 @@
 {
-  "celtic-oriley-brighton-goal": {
-    "at": "2026-10-16T11:50:15+00:00",
-    "views": 516,
-    "link": "https://celtsarehere.com/celtic-oriley-brighton-goal/",
-    "mode": "shareNow",
-    "buffer": "post 6ad20f77f24c5797a2397a79 due 2026-10-16T11:50:15.828Z"
-  },
   "celtic-fan-protest-benfica": {
     "at": "2026-10-16T12:50:16+00:00",
     "views": 775,
@@ -3059,5 +3052,13 @@
     "mode": "shareNow",
     "buffer": "post 6b30ed6c3e18cd5004a1d9aa due 2026-12-27T10:50:20.913Z",
     "x": "post 6b30ed777b4f623d92610e7b due 2026-12-27T10:50:31.459Z"
+  },
+  "celtic-sold-out-boxing-day-motherwell-empty-seats": {
+    "at": "2026-12-27T12:50:20+00:00",
+    "views": 1071,
+    "link": "https://celtsarehere.com/celtic-sold-out-boxing-day-motherwell-empty-seats/",
+    "mode": "shareNow",
+    "buffer": "post 6b3109abe1a66c0620c0615d due 2026-12-27T12:50:51.624Z",
+    "x": "post 6b3109b37ef1858d8517a8d4 due 2026-12-27T12:50:59.116Z"
   }
 }
