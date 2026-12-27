@@ -1,11 +1,4 @@
 {
-  "celtic-oxlade-chamberlain-hearts": {
-    "at": "2026-10-16T10:50:15+00:00",
-    "views": 977,
-    "link": "https://celtsarehere.com/celtic-oxlade-chamberlain-hearts/",
-    "mode": "shareNow",
-    "buffer": "post 6ad2016860e6a12e6b236966 due 2026-10-16T10:50:16.080Z"
-  },
   "celtic-oriley-brighton-goal": {
     "at": "2026-10-16T11:50:15+00:00",
     "views": 516,
@@ -3058,5 +3051,13 @@
     "mode": "shareNow",
     "buffer": "post 6b300c6ae8f6f9c9e76b70ed due 2026-12-26T18:50:18.721Z",
     "x": "post 6b300c6c3b7750b7ea1d093e due 2026-12-26T18:50:20.163Z"
+  },
+  "shaun-maloney-plymouth-argyle-manager": {
+    "at": "2026-12-27T10:50:20+00:00",
+    "views": 521,
+    "link": "https://celtsarehere.com/shaun-maloney-plymouth-argyle-manager/",
+    "mode": "shareNow",
+    "buffer": "post 6b30ed6c3e18cd5004a1d9aa due 2026-12-27T10:50:20.913Z",
+    "x": "post 6b30ed777b4f623d92610e7b due 2026-12-27T10:50:31.459Z"
   }
 }
