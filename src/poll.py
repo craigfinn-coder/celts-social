@@ -328,17 +328,43 @@ def social_headline(post: dict) -> str:
     return (post.get("title") or {}).get("rendered", "")
 
 
+def social_image_url(post: dict) -> str | None:
+    """The photo picked in the WordPress "Social card photo" box, if any.
+
+    Exposed as cah_social_image_url on the post in the REST API. Only the card
+    uses it: the article keeps its own featured image. Empty box -> None.
+    """
+    url = post.get("cah_social_image_url")
+    if isinstance(url, str) and url.strip().startswith("https://"):
+        return url.strip()
+    return None
+
+
+def card_photo(post: dict) -> tuple[str, bytes] | None:
+    """(url, bytes) for the card: the picked photo first, else the featured
+    image. A picked photo that won't load must never cost us the card."""
+    picked = social_image_url(post)
+    if picked:
+        try:
+            return picked, _get(picked).content
+        except Exception as exc:            # noqa: BLE001
+            print(f"  ! social card photo would not load ({exc}) "
+                  "- using the featured image", file=sys.stderr)
+    url = featured_image_url(post)
+    return (url, _get(url).content) if url else None
+
+
 def process(post: dict, headline_override: str | None = None) -> list[Path]:
     title = headline_override or social_headline(post)
     link = post.get("link", "")
-    img_url = featured_image_url(post)
+    found = card_photo(post)
 
-    if not img_url:
+    if not found:
         print(f"  ! no featured image on {link} - skipped")
         return []
 
+    img_url, photo = found
     print(f"  photo: {img_url}")
-    photo = _get(img_url).content
 
     date = (post.get("date_gmt") or datetime.now(timezone.utc).isoformat())[:10]
     slug = slugify(post.get("slug") or clean_headline(title).lower())
