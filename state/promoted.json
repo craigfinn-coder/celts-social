@@ -1,11 +1,4 @@
 {
-  "celtic-park-trolls-hearts": {
-    "at": "2026-10-18T17:50:16+00:00",
-    "views": 2984,
-    "link": "https://celtsarehere.com/celtic-park-trolls-hearts/",
-    "mode": "shareNow",
-    "buffer": "post 6ad506d8a48c8f8371aab317 due 2026-10-18T17:50:16.785Z"
-  },
   "celtic-duo-injured-celta": {
     "at": "2026-10-18T18:50:16+00:00",
     "views": 2680,
@@ -3067,5 +3060,13 @@
     "mode": "shareNow",
     "buffer": "post 6b325b132947d604205fc9f3 due 2026-12-28T12:50:27.965Z",
     "x": "post 6b325b1b20fdbc28000854be due 2026-12-28T12:50:35.687Z"
+  },
+  "nicolas-kuhn-gladbach-january-celtic": {
+    "at": "2026-12-28T20:50:35+00:00",
+    "views": 1619,
+    "link": "https://celtsarehere.com/nicolas-kuhn-gladbach-january-celtic/",
+    "mode": "shareNow",
+    "buffer": "post 6b32cb9cbea326270004c690 due 2026-12-28T20:50:36.202Z",
+    "x": "post 6b32cba59efd29bb473a88ef due 2026-12-28T20:50:45.732Z"
   }
 }
