@@ -1,11 +1,4 @@
 {
-  "celtic-duo-injured-celta": {
-    "at": "2026-10-18T18:50:16+00:00",
-    "views": 2680,
-    "link": "https://celtsarehere.com/celtic-duo-injured-celta/",
-    "mode": "shareNow",
-    "buffer": "post 6ad514e90b0d72757a354a47 due 2026-10-18T18:50:17.041Z"
-  },
   "oneill-touchline-frustration-celtic-star": {
     "at": "2026-10-18T19:50:17+00:00",
     "views": 2148,
@@ -3068,5 +3061,13 @@
     "mode": "shareNow",
     "buffer": "post 6b32cb9cbea326270004c690 due 2026-12-28T20:50:36.202Z",
     "x": "post 6b32cba59efd29bb473a88ef due 2026-12-28T20:50:45.732Z"
+  },
+  "celtic-away-tickets-spfl-pyro": {
+    "at": "2026-12-28T22:50:20+00:00",
+    "views": 519,
+    "link": "https://celtsarehere.com/celtic-away-tickets-spfl-pyro/",
+    "mode": "shareNow",
+    "buffer": "post 6b32e7ad1d477da4c74c5553 due 2026-12-28T22:50:21.104Z",
+    "x": "post 6b32e7b5b998d6803b0544fb due 2026-12-28T22:50:29.648Z"
   }
 }
