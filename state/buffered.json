@@ -1,9 +1,4 @@
 {
-  "bernabei-celtic-payment-claim": {
-    "at": "2026-12-07T15:06:22+00:00",
-    "link": "https://celtsarehere.com/bernabei-celtic-payment-claim/",
-    "buffer": "post 6b16cb661aabade460d66578 due 2026-12-07T15:06:15.020Z"
-  },
   "schmeichel-celtic-family-admission": {
     "at": "2026-12-07T15:45:06+00:00",
     "link": "https://celtsarehere.com/schmeichel-celtic-family-admission/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-28T18:22:24+00:00",
     "link": "https://celtsarehere.com/celtic-away-tickets-spfl-pyro/",
     "buffer": "post 6b32a8d6b3ada33986781d17 due 2026-12-28T18:22:14.509Z"
+  },
+  "nicolas-kuhn-gladbach-january-celtic": {
+    "at": "2026-12-28T19:25:58+00:00",
+    "link": "https://celtsarehere.com/nicolas-kuhn-gladbach-january-celtic/",
+    "buffer": "post 6b32b7c461da62bb5d29d2d6 due 2026-12-28T19:25:56.988Z"
   }
 }
