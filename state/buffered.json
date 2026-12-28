@@ -1,9 +1,4 @@
 {
-  "celtic-finances-swiss-ramble-cash": {
-    "at": "2026-12-07T11:10:29+00:00",
-    "link": "https://celtsarehere.com/celtic-finances-swiss-ramble-cash/",
-    "buffer": "post 6b16941a46c4dc5d5a327d48 due 2026-12-07T11:10:18.703Z"
-  },
   "bobby-madden-celtic-penalties-st-johnstone": {
     "at": "2026-12-07T12:00:43+00:00",
     "link": "https://celtsarehere.com/bobby-madden-celtic-penalties-st-johnstone/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-28T08:51:41+00:00",
     "link": "https://celtsarehere.com/reo-hatate-hamstring-injury/",
     "buffer": "post 6b3223145e47106afe578adc due 2026-12-28T08:51:32.459Z"
+  },
+  "brighton-hyongyu-oh-celtic-transfer": {
+    "at": "2026-12-28T09:27:22+00:00",
+    "link": "https://celtsarehere.com/brighton-hyongyu-oh-celtic-transfer/",
+    "buffer": "post 6b322b72292e10551fcaf1c3 due 2026-12-28T09:27:14.402Z"
   }
 }
