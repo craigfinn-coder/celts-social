@@ -1,9 +1,4 @@
 {
-  "jota-celtic-europa-league": {
-    "at": "2026-12-08T19:30:15+00:00",
-    "link": "https://celtsarehere.com/jota-celtic-europa-league/",
-    "buffer": "post 6b185abfc7e961814e73d103 due 2026-12-08T19:30:08.016Z"
-  },
   "cyprus-supports-celtic": {
     "at": "2026-12-08T20:13:06+00:00",
     "link": "https://celtsarehere.com/cyprus-supports-celtic/",
@@ -1998,5 +1993,10 @@
     "at": "2026-12-30T18:39:26+00:00",
     "link": "https://celtsarehere.com/celtic-team-dundee-united-hassan/",
     "buffer": "post 6b354fd32d966fc1e3c367f9 due 2026-12-30T18:39:15.591Z"
+  },
+  "oneill-hassan-disciplinary-celtic": {
+    "at": "2026-12-30T19:25:41+00:00",
+    "link": "https://celtsarehere.com/oneill-hassan-disciplinary-celtic/",
+    "buffer": "post 6b355aac6fcef7f14c2264c6 due 2026-12-30T19:25:32.544Z"
   }
 }
