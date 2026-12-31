@@ -1,11 +1,4 @@
 {
-  "maloney-green-brigade-celtic-board": {
-    "at": "2026-10-21T17:50:14+00:00",
-    "views": 1705,
-    "link": "https://celtsarehere.com/maloney-green-brigade-celtic-board/",
-    "mode": "shareNow",
-    "buffer": "post 6ad8fb57bf1b50dbf9c789b1 due 2026-10-21T17:50:15.506Z"
-  },
   "celtic-double-injury-blow": {
     "at": "2026-10-21T18:50:20+00:00",
     "views": 1873,
@@ -3086,5 +3079,13 @@
     "mode": "shareNow",
     "buffer": "post 6b36a3e957624d7ef757bcdd due 2026-12-31T18:50:17.710Z",
     "x": "post 6b36a3f4e2ea5b483672afbe due 2026-12-31T18:50:28.567Z"
+  },
+  "camilo-duran-new-year-message-celtic": {
+    "at": "2026-12-31T19:50:18+00:00",
+    "views": 991,
+    "link": "https://celtsarehere.com/camilo-duran-new-year-message-celtic/",
+    "mode": "shareNow",
+    "buffer": "post 6b36b1fb583649d13540a264 due 2026-12-31T19:50:19.101Z",
+    "x": "post 6b36b2051ce30ac4b7a7d035 due 2026-12-31T19:50:29.532Z"
   }
 }
