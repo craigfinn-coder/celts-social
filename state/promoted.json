@@ -1,11 +1,4 @@
 {
-  "celtic-hearts-cameron-stv": {
-    "at": "2026-10-20T14:50:15+00:00",
-    "views": 510,
-    "link": "https://celtsarehere.com/celtic-hearts-cameron-stv/",
-    "mode": "shareNow",
-    "buffer": "post 6ad77fa88e28a63abaf0c20d due 2026-10-20T14:50:16.658Z"
-  },
   "uefa-sends-celtic-message-after-seven-goal-hearts-rout": {
     "at": "2026-10-21T07:50:14+00:00",
     "views": 842,
@@ -3081,5 +3074,13 @@
     "mode": "shareNow",
     "buffer": "post 6b35445e2d966fc1e3bd86e5 due 2026-12-30T17:50:22.458Z",
     "x": "post 6b3544696fcef7f14c17bd95 due 2026-12-30T17:50:33.363Z"
+  },
+  "celtic-pyro-away-tickets-tannadice": {
+    "at": "2026-12-31T08:50:20+00:00",
+    "views": 649,
+    "link": "https://celtsarehere.com/celtic-pyro-away-tickets-tannadice/",
+    "mode": "shareNow",
+    "buffer": "post 6b36174d6fcef7f14c6f55c1 due 2026-12-31T08:50:21.280Z",
+    "x": "post 6b3617555871fb99d5c2cfdf due 2026-12-31T08:50:29.732Z"
   }
 }
