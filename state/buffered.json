@@ -1,9 +1,4 @@
 {
-  "jota-celtic-away-europe": {
-    "at": "2026-12-09T11:23:24+00:00",
-    "link": "https://celtsarehere.com/jota-celtic-away-europe/",
-    "buffer": "post 6b193a228518de05f27fc152 due 2026-12-09T11:23:14.599Z"
-  },
   "kasper-schmeichel-celtic-retirement": {
     "at": "2026-12-09T12:24:39+00:00",
     "link": "https://celtsarehere.com/kasper-schmeichel-celtic-retirement/",
@@ -1998,5 +1993,10 @@
     "at": "2027-01-01T18:08:12+00:00",
     "link": "https://celtsarehere.com/jordi-altena-hearts-celtic-title/",
     "buffer": "post 6b37eb825871fb99d58c790d due 2027-01-01T18:08:02.701Z"
+  },
+  "green-brigade-celtic-ibrox-send-off": {
+    "at": "2027-01-01T18:34:16+00:00",
+    "link": "https://celtsarehere.com/green-brigade-celtic-ibrox-send-off/",
+    "buffer": "post 6b37f1a1392b2fb2d3d829c7 due 2027-01-01T18:34:09.388Z"
   }
 }
