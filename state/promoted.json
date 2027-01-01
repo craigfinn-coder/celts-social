@@ -1,11 +1,4 @@
 {
-  "maloney-celtic-future": {
-    "at": "2026-10-22T11:50:13+00:00",
-    "views": 1489,
-    "link": "https://celtsarehere.com/maloney-celtic-future/",
-    "mode": "shareNow",
-    "buffer": "post 6ad9f876ebec8224f3bdfca6 due 2026-10-22T11:50:14.178Z"
-  },
   "rod-stewart-celtic-board": {
     "at": "2026-10-22T15:50:19+00:00",
     "views": 814,
@@ -3091,5 +3084,13 @@
     "mode": "shareNow",
     "buffer": "post 6b380377392b2fb2d3e09dbd due 2027-01-01T19:50:15.444Z",
     "x": "post 6b380380bb0f54f22d9d7aae due 2027-01-01T19:50:24.779Z"
+  },
+  "jordi-altena-hearts-celtic-title": {
+    "at": "2027-01-01T20:50:20+00:00",
+    "views": 576,
+    "link": "https://celtsarehere.com/jordi-altena-hearts-celtic-title/",
+    "mode": "shareNow",
+    "buffer": "post 6b38118d57624d7ef7f49588 due 2027-01-01T20:50:21.715Z",
+    "x": "post 6b381196392b2fb2d3e74420 due 2027-01-01T20:50:30.324Z"
   }
 }
