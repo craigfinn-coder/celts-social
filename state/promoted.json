@@ -1,11 +1,4 @@
 {
-  "celtic-cbs-sports-verdict": {
-    "at": "2026-10-23T10:50:12+00:00",
-    "views": 591,
-    "link": "https://celtsarehere.com/celtic-cbs-sports-verdict/",
-    "mode": "shareNow",
-    "buffer": "post 6adb3be5e4169c55aac0af81 due 2026-10-23T10:50:13.112Z"
-  },
   "van-den-berg-celtic-future-latest": {
     "at": "2026-10-23T12:50:33+00:00",
     "views": 791,
@@ -3095,5 +3088,13 @@
     "mode": "shareNow",
     "buffer": "post 6b3900997dc5efb273d511b1 due 2027-01-02T13:50:17.321Z",
     "x": "post 6b3900a1392b2fb2d34d635a due 2027-01-02T13:50:25.961Z"
+  },
+  "carter-vickers-celtic-dressing-room": {
+    "at": "2027-01-02T14:50:14+00:00",
+    "views": 604,
+    "link": "https://celtsarehere.com/carter-vickers-celtic-dressing-room/",
+    "mode": "shareNow",
+    "buffer": "post 6b390ea7392b2fb2d3549b2e due 2027-01-02T14:50:15.705Z",
+    "x": "post 6b390eb15871fb99d50b70b1 due 2027-01-02T14:50:25.569Z"
   }
 }
