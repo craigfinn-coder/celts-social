@@ -1,11 +1,4 @@
 {
-  "sutton-celtic-europa-league-loss": {
-    "at": "2026-10-23T08:50:17+00:00",
-    "views": 809,
-    "link": "https://celtsarehere.com/sutton-celtic-europa-league-loss/",
-    "mode": "shareNow",
-    "buffer": "post 6adb1fc9d8e05f97fb093076 due 2026-10-23T08:50:18.032Z"
-  },
   "celtic-cbs-sports-verdict": {
     "at": "2026-10-23T10:50:12+00:00",
     "views": 591,
@@ -3094,5 +3087,13 @@
     "mode": "shareNow",
     "buffer": "post 6b38f28757624d7ef75242c7 due 2027-01-02T12:50:15.507Z",
     "x": "post 6b38f2907dc5efb273cdece5 due 2027-01-02T12:50:24.179Z"
+  },
+  "jota-misses-celtic-training-ibrox": {
+    "at": "2027-01-02T13:50:16+00:00",
+    "views": 2979,
+    "link": "https://celtsarehere.com/jota-misses-celtic-training-ibrox/",
+    "mode": "shareNow",
+    "buffer": "post 6b3900997dc5efb273d511b1 due 2027-01-02T13:50:17.321Z",
+    "x": "post 6b3900a1392b2fb2d34d635a due 2027-01-02T13:50:25.961Z"
   }
 }
