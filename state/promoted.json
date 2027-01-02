@@ -1,11 +1,4 @@
 {
-  "celtic-january-transfer-window-priorities": {
-    "at": "2026-10-22T16:50:16+00:00",
-    "views": 1534,
-    "link": "https://celtsarehere.com/celtic-january-transfer-window-priorities/",
-    "mode": "shareNow",
-    "buffer": "post 6ada3ec9ad1fc1b55278a7b1 due 2026-10-22T16:50:17.580Z"
-  },
   "sutton-celtic-europa-league-loss": {
     "at": "2026-10-23T08:50:17+00:00",
     "views": 809,
@@ -3093,5 +3086,13 @@
     "mode": "shareNow",
     "buffer": "post 6b38e4786f411e80c706c559 due 2027-01-02T11:50:16.243Z",
     "x": "post 6b38e4814ded4d9c917dd8d6 due 2027-01-02T11:50:25.719Z"
+  },
+  "oneill-celtic-long-term-injuries": {
+    "at": "2027-01-02T12:50:14+00:00",
+    "views": 2473,
+    "link": "https://celtsarehere.com/oneill-celtic-long-term-injuries/",
+    "mode": "shareNow",
+    "buffer": "post 6b38f28757624d7ef75242c7 due 2027-01-02T12:50:15.507Z",
+    "x": "post 6b38f2907dc5efb273cdece5 due 2027-01-02T12:50:24.179Z"
   }
 }
